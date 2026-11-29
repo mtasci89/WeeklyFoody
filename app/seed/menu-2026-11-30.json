@@ -1,6 +1,6 @@
 {
- "id": "menu-2026-11-30",
- "aciklama": "Kullanıcının sohbette Claude ile seçtiği 30 Kasım – 2 Aralık menüsü (Perşembe–Pazar yok, 5 meze).",
+ "id": "menu-2026-11-30-v2",
+ "aciklama": "Kullanıcının sohbette Claude ile seçtiği 30 Kasım – 2 Aralık menüsü (Perşembe–Pazar yok, meze yok, Çarşamba kinoa). İlk sürümün (menu-2026-11-30) yerine geçer.",
  "hafta_baslangic": "2026-11-30",
  "onayla": true,
  "kurallar": [
@@ -42,7 +42,7 @@
    },
    {
     "slot": "dinner_side",
-    "tarif": "Tereyağlı Pirinç Pilavı"
+    "tarif": "Limonlu-Maydanozlu Kinoa"
    },
    {
     "slot": "dinner_salad",
@@ -50,13 +50,7 @@
    }
   ]
  },
- "mezeler": [
-  "Mast-o Musir (Arpacık Soğanlı Yoğurt)",
-  "Badrijani (Gürcü Cevizli Patlıcan Ruloları)",
-  "Yoğurtlu Kırmızı Turp",
-  "Kırmızı Lahana, Nar ve Ceviz Salatası",
-  "Hardallı-Dereotlu Doldurulmuş Yumurta"
- ],
+ "mezeler": [],
  "bos_gunler": [
   "2026-12-03",
   "2026-12-04",
@@ -178,7 +172,7 @@
     "1 yemek kaşığı nar ekşisi",
     "Tuz"
    ],
-   "hazirlanis": "1. Marulu yıkayıp ince doğrayın; taze soğanı ve dereotunu kıyın.\n2. Narın tanelerini çıkarın (yarısı salataya, yarısı mezelere).\n3. Limon suyu, zeytinyağı, nar ekşisi ve tuzla sos yapın; servisten hemen önce karıştırın.",
+   "hazirlanis": "1. Marulu yıkayıp ince doğrayın; taze soğanı ve dereotunu kıyın.\n2. Narın tanelerini çıkarın.\n3. Limon suyu, zeytinyağı, nar ekşisi ve tuzla sos yapın; servisten hemen önce karıştırın.",
    "kcal": 110,
    "protein_g": 2
   },
@@ -207,20 +201,24 @@
    "protein_g": 38
   },
   {
-   "ad": "Tereyağlı Pirinç Pilavı",
+   "ad": "Limonlu-Maydanozlu Kinoa",
    "kategori": "side",
-   "mutfak": "Türk",
+   "mutfak": "Akdeniz",
    "porsiyon": 4,
    "protein": null,
    "vejetaryen": true,
    "malzemeler": [
-    "2 su bardağı pirinç",
-    "40 g tereyağı",
+    "1,5 su bardağı kinoa",
+    "3 su bardağı tavuk suyu",
+    "1 adet limon",
+    "1 demet maydanoz",
+    "2 adet taze soğan",
+    "2 yemek kaşığı zeytinyağı",
     "Tuz"
    ],
-   "hazirlanis": "1. Pirinci ılık tuzlu suda 20 dakika bekletip suyu berraklaşana kadar yıkayın, süzün.\n2. Tereyağında pirinci 3 dakika, taneler şeffaflaşana kadar kavurun.\n3. 3 su bardağı sıcak su ve tuzu ekleyin; kaynayınca kısın, kapağı kapalı 15 dakika pişirin, 10 dakika demlendirin.",
-   "kcal": 330,
-   "protein_g": 6
+   "hazirlanis": "1. Kinoayı ince süzgeçte bol suyla yıkayın.\n2. Tavuk suyu ve tuzla kaynatın, kısık ateşte kapağı kapalı 15 dakika suyunu çekene kadar pişirin; 5 dakika demlendirip çatalla kabartın.\n3. Limonun rendelenmiş kabuğu ve suyu, zeytinyağı, kıyılmış maydanoz ve taze soğanı karıştırın.",
+   "kcal": 230,
+   "protein_g": 8
   },
   {
    "ad": "Sumaklı Roka ve Kırmızı Soğan Salatası",
@@ -240,106 +238,6 @@
    "hazirlanis": "1. Rokayı yıkayıp kurulayın; kırmızı soğanı ince ay dilim doğrayıp sumak ve tuzla ovun.\n2. Limon suyu ve zeytinyağını çırpın.\n3. Servisten hemen önce roka, soğan ve sosu karıştırın.",
    "kcal": 90,
    "protein_g": 2
-  },
-  {
-   "ad": "Mast-o Musir (Arpacık Soğanlı Yoğurt)",
-   "kategori": "meze",
-   "mutfak": "İran",
-   "porsiyon": 4,
-   "protein": null,
-   "vejetaryen": true,
-   "malzemeler": [
-    "2 su bardağı süzme yoğurt",
-    "8 adet arpacık soğan",
-    "1 diş sarımsak",
-    "1 yemek kaşığı kuru nane",
-    "1 yemek kaşığı zeytinyağı",
-    "Tuz"
-   ],
-   "hazirlanis": "1. Arpacık soğanları çok ince kıyın, bir tutam tuzla ovup 10 dakika bekletin; soğuk suyla durulayıp iyice süzün (keskinliği gider).\n2. Yoğurdu ezilmiş sarımsak ve tuzla çırpın, soğanları karıştırın.\n3. Üzerine kuru nane serpip zeytinyağı gezdirin; buzdolabında 1 saat dinlendirin. 3 gün durur.",
-   "kcal": 110,
-   "protein_g": 7
-  },
-  {
-   "ad": "Badrijani (Gürcü Cevizli Patlıcan Ruloları)",
-   "kategori": "meze",
-   "mutfak": "Gürcü",
-   "porsiyon": 4,
-   "protein": null,
-   "vejetaryen": true,
-   "malzemeler": [
-    "3 adet patlıcan",
-    "1 su bardağı ceviz",
-    "3 diş sarımsak",
-    "0,5 demet taze kişniş",
-    "1 tatlı kaşığı kişniş tohumu",
-    "1 yemek kaşığı elma sirkesi",
-    "4 yemek kaşığı zeytinyağı",
-    "Tuz"
-   ],
-   "hazirlanis": "1. Patlıcanları boyuna 0,5 cm kalınlığında dilimleyin, tuz serpip 15 dakika bekletin, kurulayın.\n2. Dilimlerin iki yüzünü zeytinyağıyla fırçalayıp yağlı kağıt serili tepsiye dizin; 220°C fırında 15–18 dakika yumuşayana kadar pişirin (kızartmaktan kolay ve hafif).\n3. Ceviz, sarımsak, kişniş, toz kişniş tohumu, sirke, tuz ve 4–5 yemek kaşığı suyu rondoda koyu bir krema olana kadar çekin.\n4. Soğuyan her dilime bir tatlı kaşığı harç sürüp rulo yapın; Salı günkü narın kalan tanelerini üzerine serpin.",
-   "kcal": 220,
-   "protein_g": 6
-  },
-  {
-   "ad": "Yoğurtlu Kırmızı Turp",
-   "kategori": "meze",
-   "mutfak": "Türk",
-   "porsiyon": 4,
-   "protein": null,
-   "vejetaryen": true,
-   "malzemeler": [
-    "2 demet kırmızı turp",
-    "1,5 su bardağı süzme yoğurt",
-    "1 diş sarımsak",
-    "0,5 demet dereotu",
-    "1 yemek kaşığı zeytinyağı",
-    "Tuz"
-   ],
-   "hazirlanis": "1. Turpları yıkayıp rendeleyin, avucunuzla suyunu sıkın.\n2. Yoğurdu ezilmiş sarımsak, kıyılmış dereotu ve tuzla çırpın.\n3. Turpla karıştırıp zeytinyağı gezdirin. Yiyeceğiniz gün hazırlayın (turp bekledikçe su salar).",
-   "kcal": 80,
-   "protein_g": 5
-  },
-  {
-   "ad": "Kırmızı Lahana, Nar ve Ceviz Salatası",
-   "kategori": "meze",
-   "mutfak": null,
-   "porsiyon": 4,
-   "protein": null,
-   "vejetaryen": true,
-   "malzemeler": [
-    "0,5 adet kırmızı lahana",
-    "0,5 su bardağı ceviz",
-    "1 su bardağı süzme yoğurt",
-    "0,5 adet limon",
-    "1 diş sarımsak",
-    "1 yemek kaşığı zeytinyağı",
-    "Tuz"
-   ],
-   "hazirlanis": "1. Lahanayı çok ince doğrayın, bir tutam tuzla ovup 10 dakika bekletin; çıkan suyu süzün.\n2. Yoğurt, limon suyu, ezilmiş sarımsak ve zeytinyağını çırpın.\n3. Lahanayı sosla karıştırın; üzerine kabaca kırılmış ceviz ve birkaç kaşık nar tanesi serpin. Buzdolabında 2 gün durur.",
-   "kcal": 130,
-   "protein_g": 4
-  },
-  {
-   "ad": "Hardallı-Dereotlu Doldurulmuş Yumurta",
-   "kategori": "meze",
-   "mutfak": null,
-   "porsiyon": 4,
-   "protein": null,
-   "vejetaryen": true,
-   "malzemeler": [
-    "8 adet yumurta",
-    "0,25 su bardağı süzme yoğurt",
-    "1 yemek kaşığı mayonez",
-    "1 yemek kaşığı hardal",
-    "0,5 demet dereotu",
-    "0,5 tatlı kaşığı tatlı toz biber",
-    "Tuz",
-    "Karabiber"
-   ],
-   "hazirlanis": "1. Yumurtaları kaynar suda 10 dakika haşlayıp soğuk suya alın, soyun ve boyuna ikiye kesin.\n2. Sarıları çıkarıp çatalla ezin; yoğurt, mayonez, hardal, kıyılmış dereotu, tuz ve karabiberle pürüzsüz olana kadar karıştırın.\n3. Karışımı kaşıkla (ya da poşetin ucunu kesip sıkarak) beyazlara doldurun.\n4. Üzerine tatlı toz biber ve dereotu serpin. Buzdolabında 2 gün durur.",
-   "kcal": 120,
-   "protein_g": 8
   }
  ]
 }

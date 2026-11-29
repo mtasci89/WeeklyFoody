@@ -1,5 +1,16 @@
 # WeeklyFoody — devir notu
 
+## 2026-11-29 — Claude: 30 Kasım menüsü v2 (meze yok, Çarşamba kinoa); "onaylı menüde bir şey yok"
+
+- Kullanıcı: "Onaylı menüde bir şey yok" + "mezeleri iptal et, mezgitle pilav yerine kinoa". Hafta
+  hesabı doğru (Pazar 29 Kasım'da gelecek hafta = 30 Kasım), uygulamanın seçimi de doğru; boş görünmesi
+  yüklemenin sunucuda yapılmadığını ya da hata verdiğini gösteriyor. Doğrulanmadı: kullanıcıdan
+  güncelleme sonrası `./deploy/sunucu-gunluk.sh 300 | grep -i seed` çıktısı istendi.
+- `app/seed/menu-2026-11-30.json` artık id `menu-2026-11-30-v2` (ilk sürüm sunucuda uygulandıysa da
+  üzerine yazar): 9 tarif, Çrş Limonlu-Maydanozlu Kinoa, `mezeler: []`.
+- `app/seed_import.py`: `"mezeler": []` o haftanın mezelerini kaldırır (önceden boş liste dokunmuyordu).
+- Test, önce mezeli/pilavlı eski sürümü uygulayıp v2'nin temizlediğini denetliyor. 531 test geçti.
+
 ## 2026-11-29 — Claude: 30 Kasım – 2 Aralık menüsü (3 gün) uygulamaya
 
 - Kullanıcı: Perşembe–Cuma yok; bir gün çevirme gibi fırında bütün tavuk; Silivri köftesi gibi yaylanan

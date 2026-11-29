@@ -183,8 +183,9 @@ def test_november_16_easy_menu_is_loaded(db, settings, tmp_path):
     assert {"kuzu incik", "kemiksiz tavuk but", "mezgit fileto", "labne"} <= shopping
 
 
-def test_november_30_menu_is_loaded_for_three_days(db, settings, tmp_path):
-    """30 Kasım – 2 Aralık: yalnız üç gün (her günde salata), 5 meze; Perşembe–Pazar boş."""
+def test_november_30_menu_is_loaded_for_three_days_without_mezes(db, settings, tmp_path):
+    """30 Kasım – 2 Aralık: üç gün (her günde salata), meze yok, Çarşamba kinoa; Perşembe–Pazar boş.
+    İlk sürüm sunucuya mezeleriyle yüklenmiş olsa bile `mezeler: []` onları kaldırır."""
     from app.memory.preferences import PreferenceService
     from app.memory.rules import MealRules
 
@@ -193,10 +194,19 @@ def test_november_30_menu_is_loaded_for_three_days(db, settings, tmp_path):
         PreferenceService(db).add(ban)
     data = json.loads((seed_import.SEED_DIR / "menu-2026-11-30.json").read_text(encoding="utf-8"))
     configured = settings.model_copy(update={"data_dir": tmp_path})
+    # Önceki sürüm: aynı hafta, mezeli, Çarşamba pilavlı.
+    old = json.loads(json.dumps(data))
+    old["id"] = "menu-2026-11-30"
+    old["mezeler"] = ["Tahinli Piyaz"]
+    old["tarifler"].append({"ad": "Tereyağlı Pirinç Pilavı", "kategori": "side", "malzemeler": ["2 su bardağı pirinç"],
+                            "hazirlanis": "1. Pişirin."})
+    old["gunler"]["2026-12-02"][1] = {"slot": "dinner_side", "tarif": "Tereyağlı Pirinç Pilavı"}
+    seed_import.apply_seed(db, configured, old)
 
     summary = seed_import.apply_seed(db, configured, data)
 
-    assert "14 tarif" in summary and "9 öğün" in summary and "5 meze" in summary and "uyarı" not in summary
+    assert data["id"] == "menu-2026-11-30-v2" and data["mezeler"] == []
+    assert "9 tarif" in summary and "9 öğün" in summary and "0 meze" in summary and "uyarı" not in summary
     rules = MealRules.from_db(db)
     service = RecipeService(db)
     for row in data["tarifler"]:
@@ -204,11 +214,15 @@ def test_november_30_menu_is_loaded_for_three_days(db, settings, tmp_path):
     db.expire_all()
     session = db.query(WeeklyPlanningSession).filter_by(week_start=date(2026, 11, 30)).one()
     assert session.state == SessionState.APPROVED
+    assert not [i for i in session.meal_plan.items if i.meal_slot.startswith("hafta_")]
     days = {}
     for item in session.meal_plan.items:
-        if not item.meal_slot.startswith("hafta_"):
-            days.setdefault(item.date, set()).add(item.meal_slot)
-    assert days == {date(2026, 11, 30) + timedelta(days=d): {"dinner_main", "dinner_side", "dinner_salad"} for d in range(3)}
-    assert {i.recipe.name for i in session.meal_plan.items if i.date == date(2026, 11, 30)} >= {"Silivri Usulü Köfte"}
+        days.setdefault(item.date, {})[item.meal_slot] = item.recipe.name
+    assert set(days) == {date(2026, 11, 30) + timedelta(days=d) for d in range(3)}
+    assert all(set(slots) == {"dinner_main", "dinner_side", "dinner_salad"} for slots in days.values())
+    assert days[date(2026, 11, 30)]["dinner_main"] == "Silivri Usulü Köfte"
+    assert days[date(2026, 12, 1)]["dinner_main"] == "Çevirme Usulü Fırında Bütün Tavuk"
+    assert days[date(2026, 12, 2)]["dinner_side"] == "Limonlu-Maydanozlu Kinoa"
     shopping = {i.name for i in ShoppingListService(db, configured).generate(session.meal_plan)}
-    assert {"dana kıyma", "bütün tavuk", "mezgit fileto"} <= shopping
+    assert {"dana kıyma", "bütün tavuk", "mezgit fileto", "kinoa"} <= shopping
+    assert "pirinç" not in shopping

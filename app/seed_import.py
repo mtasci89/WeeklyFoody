@@ -10,6 +10,7 @@ Yükleme: tarifler (malzemeler, hazırlanış, tahmini kalori) kütüphaneye yaz
 o haftanın planında dosyada geçen günler ve haftalık mezeler değiştirilir,
 `bos_gunler` boşaltılır, diğer günler korunur; `onayla` doğruysa menü onaylı olur. Kullanıcı
 menüyü kendisi seçtiği için ev kurallarına aykırılık onayı durdurmaz, günlüğe yazılır.
+`mezeler: []` o haftanın mezelerini kaldırır.
 `kurallar`: sohbette söylenen kalıcı ev kuralları (ör. "alkol kullanma"), yoksa eklenir.
 """
 from __future__ import annotations
@@ -111,7 +112,8 @@ def apply_seed(db, settings, data: dict) -> str:
     # Dosyadaki günler değiştirilir; `bos_gunler` boşaltılır (dışarıda/plansız); diğerleri korunur.
     days = {date.fromisoformat(d) for d in [*data["gunler"], *data.get("bos_gunler", [])]}
     from app.config import is_weekly_slot
-    replace_weekly = bool(data.get("mezeler"))
+    # "mezeler": [] haftanın mezelerini boşaltır ("bu hafta meze olmasın"); alan yoksa mezelere dokunulmaz.
+    replace_weekly = "mezeler" in data
     for item in list(plan.items):
         if item.date in days and not is_weekly_slot(item.meal_slot) or (replace_weekly and is_weekly_slot(item.meal_slot)):
             plan.items.remove(item)
