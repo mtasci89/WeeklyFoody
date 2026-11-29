@@ -1,5 +1,19 @@
 # WeeklyFoody — devir notu
 
+## 2026-11-29 — Claude: 30 Kasım – 2 Aralık menüsü (3 gün) uygulamaya
+
+- Kullanıcı: Perşembe–Cuma yok; bir gün çevirme gibi fırında bütün tavuk; Silivri köftesi gibi yaylanan
+  köfte tarifi; "biraz salata olsun"; ilk önerdiğim egzotik yemekleri (Toskana hindi, hawawshi, Peru
+  tavuğu, gulaş) beğenmedi. Seçilen: Pzt Silivri usulü köfte + közlenmiş biber-domates + tahinli piyaz;
+  Salı çevirme usulü fırında bütün tavuk + fırında kıtır patates + narlı kıvırcık salata; Çrş mezgit
+  buğulama + tereyağlı pirinç pilavı + sumaklı roka salatası. Mezeler: mast-o musir, badrijani, yoğurtlu
+  kırmızı turp, kırmızı lahana-nar-ceviz salatası, hardallı-dereotlu doldurulmuş yumurta. 3–6 Aralık boş.
+- Yeni `app/seed/menu-2026-11-30.json` (14 tarif) + test. Kod değişmedi. 531 test geçti.
+- Kontrol: ev kurallarına takılan yok, tabak uyumu notu yok, alışveriş listesi temiz.
+- Canlıda: kullanıcı sunucuyu güncelleyince açılışta bir kez uygulanır (`seed_applied menu-2026-11-30`);
+  1.15'te Cumartesi'den itibaren "Onaylı menü"de görünür.
+- Not: kullanıcı yeni bir menüde daha tanıdık yemekler + her günde salata istiyor.
+
 ## 2026-11-15 — Claude: Foody 1.15 — hafta bitince gelecek haftanın onaylı menüsü
 
 - Kullanıcı: "Güncelledim ama onaylı menü aynı kaldı" (Pazar). Neden: uygulamadaki `bolumSec`

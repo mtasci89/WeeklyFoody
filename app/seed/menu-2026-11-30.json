@@ -1,0 +1,345 @@
+{
+ "id": "menu-2026-11-30",
+ "aciklama": "Kullanıcının sohbette Claude ile seçtiği 30 Kasım – 2 Aralık menüsü (Perşembe–Pazar yok, 5 meze).",
+ "hafta_baslangic": "2026-11-30",
+ "onayla": true,
+ "kurallar": [
+  "alkol kullanma"
+ ],
+ "gunler": {
+  "2026-11-30": [
+   {
+    "slot": "dinner_main",
+    "tarif": "Silivri Usulü Köfte"
+   },
+   {
+    "slot": "dinner_side",
+    "tarif": "Közlenmiş Biber ve Domates"
+   },
+   {
+    "slot": "dinner_salad",
+    "tarif": "Tahinli Piyaz"
+   }
+  ],
+  "2026-12-01": [
+   {
+    "slot": "dinner_main",
+    "tarif": "Çevirme Usulü Fırında Bütün Tavuk"
+   },
+   {
+    "slot": "dinner_side",
+    "tarif": "Fırında Kıtır Patates"
+   },
+   {
+    "slot": "dinner_salad",
+    "tarif": "Narlı Kıvırcık Salata"
+   }
+  ],
+  "2026-12-02": [
+   {
+    "slot": "dinner_main",
+    "tarif": "Mezgit Buğulama"
+   },
+   {
+    "slot": "dinner_side",
+    "tarif": "Tereyağlı Pirinç Pilavı"
+   },
+   {
+    "slot": "dinner_salad",
+    "tarif": "Sumaklı Roka ve Kırmızı Soğan Salatası"
+   }
+  ]
+ },
+ "mezeler": [
+  "Mast-o Musir (Arpacık Soğanlı Yoğurt)",
+  "Badrijani (Gürcü Cevizli Patlıcan Ruloları)",
+  "Yoğurtlu Kırmızı Turp",
+  "Kırmızı Lahana, Nar ve Ceviz Salatası",
+  "Hardallı-Dereotlu Doldurulmuş Yumurta"
+ ],
+ "bos_gunler": [
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-05",
+  "2026-12-06"
+ ],
+ "tarifler": [
+  {
+   "ad": "Silivri Usulü Köfte",
+   "kategori": "main",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": "beef",
+   "vejetaryen": false,
+   "malzemeler": [
+    "1 kg dana kıyma",
+    "100 g bayat ekmek içi",
+    "1 adet kuru soğan",
+    "1 tatlı kaşığı karabiber",
+    "0,5 tatlı kaşığı kimyon",
+    "0,5 tatlı kaşığı karbonat",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Kasaptan köftelik, yaklaşık yüzde 20 yağlı, iki kez çekilmiş dana kıyma isteyin. Yağsız kıymayla köfte kuru ve sert olur.\n2. Ekmek içini ufalayıp 3–4 yemek kaşığı suyla ıslatın, avucunuzla sıkıp suyunu atın.\n3. Soğanı rendeleyip ince süzgeçte bastırarak suyunu çıkarın. Yalnız suyunu (2–3 yemek kaşığı) kullanın, posasını atın; soğan parçası köftenin dokusunu bozar.\n4. Kıymayı geniş bir kaba alın, 1,5 tatlı kaşığı tuz ve karbonatı serpin. Ellerinizi soğuk suyla ıslatarak, avuç içiyle bastırıp katlayarak tam 10 dakika yoğurun. Kıyma rengi açılıp sakız gibi yapışkan olmalı, kaptan tek parça kalkmalı. Yaylanmanın sırrı bu uzun yoğurma ve tuzun başta eklenmesidir.\n5. Ekmek, soğan suyu, karabiber ve kimyonu ekleyip 3–4 dakika daha yoğurun; bu sırada 2–3 yemek kaşığı buzlu su ekleyin.\n6. Üzerini kapatıp buzdolabında en az 2 saat, mümkünse bir gece dinlendirin (sabah yoğurup akşam pişirmek idealdir).\n7. Islak elle yaklaşık 3 cm eninde, 1,5 cm kalınlığında, 6–7 cm boyunda köfteler şekillendirin; ortalarına parmakla hafifçe bastırın.\n8. Döküm ya da ızgara tavayı dumanı çıkana kadar kızdırın. Köfteleri birkaç damla yağla her yüzü 3–4 dakika pişirin; sık çevirmeyin, bastırmayın.",
+   "kcal": 480,
+   "protein_g": 34
+  },
+  {
+   "ad": "Közlenmiş Biber ve Domates",
+   "kategori": "side",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "4 adet kapya biber",
+    "4 adet domates",
+    "1 yemek kaşığı zeytinyağı",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Biberleri ve domatesleri köftelerden önce aynı kızgın tavada ya da 250°C fırının ızgarasında, kabukları yer yer kararana kadar 10–12 dakika közleyin.\n2. Biberleri bir kapta 5 dakika kapağı kapalı terletip kabuklarını soyun.\n3. Zeytinyağı ve tuz gezdirip köftelerin yanında servis edin.",
+   "kcal": 60,
+   "protein_g": 2
+  },
+  {
+   "ad": "Tahinli Piyaz",
+   "kategori": "salad",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "600 g haşlanmış kuru fasulye",
+    "1 adet kırmızı soğan",
+    "1 yemek kaşığı sumak",
+    "1 demet maydanoz",
+    "3 yemek kaşığı tahin",
+    "1 adet limon",
+    "3 yemek kaşığı zeytinyağı",
+    "1 diş sarımsak",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Hazır haşlanmış kuru fasulyeyi (kavanoz ya da konserve) yıkayıp süzün.\n2. Kırmızı soğanı ince piyazlık doğrayın, sumak ve bir tutam tuzla ovun.\n3. Sos: tahin, limon suyu, ezilmiş sarımsak, zeytinyağı, tuz ve 3–4 yemek kaşığı suyu akıcı olana kadar çırpın.\n4. Fasulyeyi sosla karıştırın; üzerine sumaklı soğan ve kıyılmış maydanozu koyun.",
+   "kcal": 220,
+   "protein_g": 9
+  },
+  {
+   "ad": "Çevirme Usulü Fırında Bütün Tavuk",
+   "kategori": "main",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": "chicken",
+   "vejetaryen": false,
+   "malzemeler": [
+    "1 adet bütün tavuk",
+    "60 g tereyağı",
+    "4 diş sarımsak",
+    "1 yemek kaşığı kekik",
+    "1 tatlı kaşığı tatlı toz biber",
+    "1 adet limon",
+    "Tuz",
+    "Karabiber"
+   ],
+   "hazirlanis": "1. Bir gece önce (ya da sabah): yaklaşık 1,8 kg'lık tavuğu kağıt havluyla iyice kurulayın, her yerine 1 yemek kaşığı tuz serpin, buzdolabında üstü açık bekletin. Derinin çıtır olmasını bu sağlar.\n2. Fırını 200°C'ye ısıtın. Oda sıcaklığındaki tereyağını ezilmiş sarımsak, kekik, tatlı toz biber, limonun rendelenmiş kabuğu ve karabiberle ezin.\n3. Göğüs derisini parmaklarınızla etten ayırın; yağın yarısını derinin altına, kalanını dışına sürün. Limonu ikiye kesip tavuğun içine koyun, bacaklarını iple bağlayın.\n4. Patateslerin olduğu tepsinin üzerine ızgara telini koyun, tavuğu göğsü yukarı gelecek şekilde telin üstüne yerleştirin; böylece çevirme gibi her yanından kızarır ve yağı patateslere damlar.\n5. 1 saat 20 dakika – 1,5 saat pişirin; ortasında bir kez tepsideki suyla sulayın. Butun en kalın yeri delindiğinde berrak su gelmeli.\n6. 10 dakika dinlendirip parçalayın.",
+   "kcal": 520,
+   "protein_g": 45
+  },
+  {
+   "ad": "Fırında Kıtır Patates",
+   "kategori": "side",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "1 kg patates",
+    "2 yemek kaşığı zeytinyağı",
+    "1 tatlı kaşığı tatlı toz biber",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Patatesleri kabuklu ya da soyulmuş, iri dilimler halinde doğrayın; zeytinyağı, tatlı toz biber ve tuzla harmanlayın.\n2. Tavuğun altındaki tepsiye yayın; tavuğun yağı ve suyu damlayarak birlikte pişsinler.\n3. Tavuk dinlenirken patatesleri 220°C'de 10–15 dakika daha, kıtır olana kadar pişirin.",
+   "kcal": 250,
+   "protein_g": 5
+  },
+  {
+   "ad": "Narlı Kıvırcık Salata",
+   "kategori": "salad",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "1 adet kıvırcık marul",
+    "1 adet nar",
+    "4 adet taze soğan",
+    "0,5 demet dereotu",
+    "1 adet limon",
+    "3 yemek kaşığı zeytinyağı",
+    "1 yemek kaşığı nar ekşisi",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Marulu yıkayıp ince doğrayın; taze soğanı ve dereotunu kıyın.\n2. Narın tanelerini çıkarın (yarısı salataya, yarısı mezelere).\n3. Limon suyu, zeytinyağı, nar ekşisi ve tuzla sos yapın; servisten hemen önce karıştırın.",
+   "kcal": 110,
+   "protein_g": 2
+  },
+  {
+   "ad": "Mezgit Buğulama",
+   "kategori": "main",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": "fish",
+   "vejetaryen": false,
+   "malzemeler": [
+    "800 g mezgit fileto",
+    "3 adet domates",
+    "2 adet dolmalık biber",
+    "1 adet kuru soğan",
+    "3 diş sarımsak",
+    "1 adet limon",
+    "3 adet defne yaprağı",
+    "3 yemek kaşığı zeytinyağı",
+    "0,5 demet maydanoz",
+    "Tuz",
+    "Karabiber"
+   ],
+   "hazirlanis": "1. Soğanı piyazlık, biberleri halka, domatesleri yuvarlak dilimler halinde doğrayın; sarımsağı dilimleyin.\n2. Geniş, kapaklı bir tencerede zeytinyağında soğan ve biberi 3 dakika, sarımsağı 1 dakika çevirin.\n3. Domateslerin yarısını tabana dizin, mezgitleri üzerine yerleştirip tuz ve karabiber serpin; kalan domatesleri, limon dilimlerini ve defne yapraklarını üstüne koyun.\n4. Yarım su bardağı sıcak su ekleyin; kapağı kapalı, kısık ateşte 15–18 dakika pişirin.\n5. Kıyılmış maydanoz serpip suyuyla birlikte servis edin. (Toplam 25 dakika.)",
+   "kcal": 320,
+   "protein_g": 38
+  },
+  {
+   "ad": "Tereyağlı Pirinç Pilavı",
+   "kategori": "side",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "2 su bardağı pirinç",
+    "40 g tereyağı",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Pirinci ılık tuzlu suda 20 dakika bekletip suyu berraklaşana kadar yıkayın, süzün.\n2. Tereyağında pirinci 3 dakika, taneler şeffaflaşana kadar kavurun.\n3. 3 su bardağı sıcak su ve tuzu ekleyin; kaynayınca kısın, kapağı kapalı 15 dakika pişirin, 10 dakika demlendirin.",
+   "kcal": 330,
+   "protein_g": 6
+  },
+  {
+   "ad": "Sumaklı Roka ve Kırmızı Soğan Salatası",
+   "kategori": "salad",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "2 demet roka",
+    "1 adet kırmızı soğan",
+    "1 yemek kaşığı sumak",
+    "1 adet limon",
+    "3 yemek kaşığı zeytinyağı",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Rokayı yıkayıp kurulayın; kırmızı soğanı ince ay dilim doğrayıp sumak ve tuzla ovun.\n2. Limon suyu ve zeytinyağını çırpın.\n3. Servisten hemen önce roka, soğan ve sosu karıştırın.",
+   "kcal": 90,
+   "protein_g": 2
+  },
+  {
+   "ad": "Mast-o Musir (Arpacık Soğanlı Yoğurt)",
+   "kategori": "meze",
+   "mutfak": "İran",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "2 su bardağı süzme yoğurt",
+    "8 adet arpacık soğan",
+    "1 diş sarımsak",
+    "1 yemek kaşığı kuru nane",
+    "1 yemek kaşığı zeytinyağı",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Arpacık soğanları çok ince kıyın, bir tutam tuzla ovup 10 dakika bekletin; soğuk suyla durulayıp iyice süzün (keskinliği gider).\n2. Yoğurdu ezilmiş sarımsak ve tuzla çırpın, soğanları karıştırın.\n3. Üzerine kuru nane serpip zeytinyağı gezdirin; buzdolabında 1 saat dinlendirin. 3 gün durur.",
+   "kcal": 110,
+   "protein_g": 7
+  },
+  {
+   "ad": "Badrijani (Gürcü Cevizli Patlıcan Ruloları)",
+   "kategori": "meze",
+   "mutfak": "Gürcü",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "3 adet patlıcan",
+    "1 su bardağı ceviz",
+    "3 diş sarımsak",
+    "0,5 demet taze kişniş",
+    "1 tatlı kaşığı kişniş tohumu",
+    "1 yemek kaşığı elma sirkesi",
+    "4 yemek kaşığı zeytinyağı",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Patlıcanları boyuna 0,5 cm kalınlığında dilimleyin, tuz serpip 15 dakika bekletin, kurulayın.\n2. Dilimlerin iki yüzünü zeytinyağıyla fırçalayıp yağlı kağıt serili tepsiye dizin; 220°C fırında 15–18 dakika yumuşayana kadar pişirin (kızartmaktan kolay ve hafif).\n3. Ceviz, sarımsak, kişniş, toz kişniş tohumu, sirke, tuz ve 4–5 yemek kaşığı suyu rondoda koyu bir krema olana kadar çekin.\n4. Soğuyan her dilime bir tatlı kaşığı harç sürüp rulo yapın; Salı günkü narın kalan tanelerini üzerine serpin.",
+   "kcal": 220,
+   "protein_g": 6
+  },
+  {
+   "ad": "Yoğurtlu Kırmızı Turp",
+   "kategori": "meze",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "2 demet kırmızı turp",
+    "1,5 su bardağı süzme yoğurt",
+    "1 diş sarımsak",
+    "0,5 demet dereotu",
+    "1 yemek kaşığı zeytinyağı",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Turpları yıkayıp rendeleyin, avucunuzla suyunu sıkın.\n2. Yoğurdu ezilmiş sarımsak, kıyılmış dereotu ve tuzla çırpın.\n3. Turpla karıştırıp zeytinyağı gezdirin. Yiyeceğiniz gün hazırlayın (turp bekledikçe su salar).",
+   "kcal": 80,
+   "protein_g": 5
+  },
+  {
+   "ad": "Kırmızı Lahana, Nar ve Ceviz Salatası",
+   "kategori": "meze",
+   "mutfak": null,
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "0,5 adet kırmızı lahana",
+    "0,5 su bardağı ceviz",
+    "1 su bardağı süzme yoğurt",
+    "0,5 adet limon",
+    "1 diş sarımsak",
+    "1 yemek kaşığı zeytinyağı",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Lahanayı çok ince doğrayın, bir tutam tuzla ovup 10 dakika bekletin; çıkan suyu süzün.\n2. Yoğurt, limon suyu, ezilmiş sarımsak ve zeytinyağını çırpın.\n3. Lahanayı sosla karıştırın; üzerine kabaca kırılmış ceviz ve birkaç kaşık nar tanesi serpin. Buzdolabında 2 gün durur.",
+   "kcal": 130,
+   "protein_g": 4
+  },
+  {
+   "ad": "Hardallı-Dereotlu Doldurulmuş Yumurta",
+   "kategori": "meze",
+   "mutfak": null,
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "8 adet yumurta",
+    "0,25 su bardağı süzme yoğurt",
+    "1 yemek kaşığı mayonez",
+    "1 yemek kaşığı hardal",
+    "0,5 demet dereotu",
+    "0,5 tatlı kaşığı tatlı toz biber",
+    "Tuz",
+    "Karabiber"
+   ],
+   "hazirlanis": "1. Yumurtaları kaynar suda 10 dakika haşlayıp soğuk suya alın, soyun ve boyuna ikiye kesin.\n2. Sarıları çıkarıp çatalla ezin; yoğurt, mayonez, hardal, kıyılmış dereotu, tuz ve karabiberle pürüzsüz olana kadar karıştırın.\n3. Karışımı kaşıkla (ya da poşetin ucunu kesip sıkarak) beyazlara doldurun.\n4. Üzerine tatlı toz biber ve dereotu serpin. Buzdolabında 2 gün durur.",
+   "kcal": 120,
+   "protein_g": 8
+  }
+ ]
+}
