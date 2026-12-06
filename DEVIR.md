@@ -1,5 +1,21 @@
 # WeeklyFoody — devir notu
 
+## 2026-12-06 — Claude: 7–11 Aralık menüsü (her gün çorba) + kişisel beslenme planı (PDF, repoda değil)
+
+- Kullanıcı kilo vermek için beslenme planı istedi; plan ve PDF'i sohbette verildi. Sağlık bilgisi
+  içerdiği için repoya konmadı (repo herkese açık). Özet (genel, gizli olmayan): akşam yemeği tabağında
+  yarısı salata, çeyreği protein, çeyreği nişasta; "çorba ya da pilav, ikisinden biri"; menüler
+  protein ağırlıklı ve her gün salatalı olsun.
+- Menü: her gün çorba + ana + yan + salata, meze yok, hafta sonu boş, sıradan ev yemekleri. Pzt mercimek /
+  fırında kekikli tavuk but / bulgur pilavı / çoban; Salı şehriye / etli kuru fasulye / pirinç pilavı /
+  turşulu mevsim; Çrş kremasız brokoli / fırında limonlu mezgit / zeytinyağlı pırasa / sumaklı roka;
+  Prş domates çorbası / fırında sebzeli köfte (hindi sote kullanıcı isteğiyle çıktı) / cacık / gavurdağı
+  usulü cevizli (pul bibersiz); Cuma yayla / kağıt kebabı / şehriyeli pilav / narlı kıvırcık.
+- Yeni `app/seed/menu-2026-12-07.json` (20 tarif; çorba öğünü `dinner_soup`) + test. Kod değişmedi.
+  532 test geçti. Ortak pilav/salata tarifleri önceki haftalarla aynı ad ve içerikte (kopya oluşmasın).
+- Açık: 30 Kasım menüsünün sunucuda uygulanıp uygulanmadığı doğrulanmadı (kullanıcı günlük çıktısını
+  göndermedi).
+
 ## 2026-11-29 — Claude: 30 Kasım menüsü v2 (meze yok, Çarşamba kinoa); "onaylı menüde bir şey yok"
 
 - Kullanıcı: "Onaylı menüde bir şey yok" + "mezeleri iptal et, mezgitle pilav yerine kinoa". Hafta

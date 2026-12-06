@@ -1,0 +1,530 @@
+{
+ "id": "menu-2026-12-07",
+ "aciklama": "Kullanıcının sohbette Claude ile seçtiği 7–11 Aralık menüsü (her gün çorba, ana, yan, salata; meze yok; hafta sonu boş).",
+ "hafta_baslangic": "2026-12-07",
+ "onayla": true,
+ "kurallar": [
+  "alkol kullanma"
+ ],
+ "gunler": {
+  "2026-12-07": [
+   {
+    "slot": "dinner_soup",
+    "tarif": "Mercimek Çorbası"
+   },
+   {
+    "slot": "dinner_main",
+    "tarif": "Fırında Kekikli Tavuk But"
+   },
+   {
+    "slot": "dinner_side",
+    "tarif": "Tereyağlı Bulgur Pilavı"
+   },
+   {
+    "slot": "dinner_salad",
+    "tarif": "Çoban Salatası"
+   }
+  ],
+  "2026-12-08": [
+   {
+    "slot": "dinner_soup",
+    "tarif": "Şehriye Çorbası"
+   },
+   {
+    "slot": "dinner_main",
+    "tarif": "Etli Kuru Fasulye"
+   },
+   {
+    "slot": "dinner_side",
+    "tarif": "Tereyağlı Pirinç Pilavı"
+   },
+   {
+    "slot": "dinner_salad",
+    "tarif": "Turşulu Mevsim Salatası"
+   }
+  ],
+  "2026-12-09": [
+   {
+    "slot": "dinner_soup",
+    "tarif": "Kremasız Brokoli Çorbası"
+   },
+   {
+    "slot": "dinner_main",
+    "tarif": "Fırında Limonlu Mezgit"
+   },
+   {
+    "slot": "dinner_side",
+    "tarif": "Zeytinyağlı Pırasa"
+   },
+   {
+    "slot": "dinner_salad",
+    "tarif": "Sumaklı Roka ve Kırmızı Soğan Salatası"
+   }
+  ],
+  "2026-12-10": [
+   {
+    "slot": "dinner_soup",
+    "tarif": "Domates Çorbası"
+   },
+   {
+    "slot": "dinner_main",
+    "tarif": "Fırında Sebzeli Köfte"
+   },
+   {
+    "slot": "dinner_side",
+    "tarif": "Cacık"
+   },
+   {
+    "slot": "dinner_salad",
+    "tarif": "Gavurdağı Usulü Cevizli Salata"
+   }
+  ],
+  "2026-12-11": [
+   {
+    "slot": "dinner_soup",
+    "tarif": "Yayla Çorbası"
+   },
+   {
+    "slot": "dinner_main",
+    "tarif": "Kağıt Kebabı"
+   },
+   {
+    "slot": "dinner_side",
+    "tarif": "Şehriyeli Pirinç Pilavı"
+   },
+   {
+    "slot": "dinner_salad",
+    "tarif": "Narlı Kıvırcık Salata"
+   }
+  ]
+ },
+ "mezeler": [],
+ "bos_gunler": [
+  "2026-12-12",
+  "2026-12-13"
+ ],
+ "tarifler": [
+  {
+   "ad": "Mercimek Çorbası",
+   "kategori": "soup",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "1,5 su bardağı kırmızı mercimek",
+    "1 adet kuru soğan",
+    "1 adet havuç",
+    "1 adet patates",
+    "1 yemek kaşığı domates salçası",
+    "30 g tereyağı",
+    "1 tatlı kaşığı kimyon",
+    "1 tatlı kaşığı tatlı toz biber",
+    "1 adet limon",
+    "Tuz",
+    "Karabiber"
+   ],
+   "hazirlanis": "1. Soğanı, havucu ve patatesi küçük doğrayın; mercimeği suyu berraklaşana kadar yıkayın.\n2. Tereyağının yarısında soğanı 3 dakika kavurun, salçayı ekleyip 1 dakika çevirin.\n3. Mercimek, havuç, patates ve 7 su bardağı sıcak suyu ekleyin; kısık ateşte 25–30 dakika, sebzeler dağılana kadar pişirin.\n4. Blenderdan geçirin; kimyon, tuz ve karabiberi ekleyip 5 dakika daha kaynatın.\n5. Kalan tereyağında tatlı toz biberi 10 saniye kızdırıp üzerine gezdirin; limonla servis edin.",
+   "kcal": 180,
+   "protein_g": 9
+  },
+  {
+   "ad": "Şehriye Çorbası",
+   "kategori": "soup",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "0,5 su bardağı tel şehriye",
+    "1 adet domates",
+    "1 yemek kaşığı domates salçası",
+    "20 g tereyağı",
+    "1 adet tavuk bulyon",
+    "0,5 demet maydanoz",
+    "1 adet limon",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Tereyağında rendelenmiş domatesi ve salçayı 3 dakika pişirin.\n2. Bulyonu ve 6 su bardağı sıcak suyu ekleyip kaynatın; şehriyeyi ekleyip 8–10 dakika pişirin.\n3. Tuzunu ayarlayın, kıyılmış maydanoz serpin; limonla servis edin.",
+   "kcal": 130,
+   "protein_g": 6
+  },
+  {
+   "ad": "Kremasız Brokoli Çorbası",
+   "kategori": "soup",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "1 adet brokoli",
+    "1 adet kuru soğan",
+    "1 adet patates",
+    "2 diş sarımsak",
+    "2 yemek kaşığı zeytinyağı",
+    "1 adet tavuk bulyon",
+    "Tuz",
+    "Karabiber"
+   ],
+   "hazirlanis": "1. Soğanı ve sarımsağı doğrayıp zeytinyağında 3 dakika çevirin.\n2. Küçük çiçeklere ayrılmış brokoliyi ve küp doğranmış patatesi ekleyin, bulyonu ve 5 su bardağı sıcak suyu ekleyin; 20 dakika pişirin.\n3. Blenderdan geçirin, tuz ve karabiberle tatlandırın. Patates çorbaya krema gerektirmeden kıvam verir.",
+   "kcal": 110,
+   "protein_g": 6
+  },
+  {
+   "ad": "Domates Çorbası",
+   "kategori": "soup",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "6 adet domates",
+    "1 adet kuru soğan",
+    "1 yemek kaşığı domates salçası",
+    "2 yemek kaşığı un",
+    "20 g tereyağı",
+    "1 adet tavuk bulyon",
+    "1 tatlı kaşığı şeker",
+    "Tuz",
+    "Karabiber"
+   ],
+   "hazirlanis": "1. Domatesleri rendeleyin (kabukları kalsın), soğanı ince doğrayın.\n2. Tereyağında soğanı 3 dakika kavurun; unu ekleyip 1 dakika, salçayı ekleyip 1 dakika daha çevirin.\n3. Domatesleri, bulyonu, şekeri ve 5 su bardağı sıcak suyu ekleyin; karıştırarak kaynatın, kısık ateşte 15 dakika pişirin.\n4. Blenderdan geçirin; tuz ve karabiberle tatlandırın.",
+   "kcal": 120,
+   "protein_g": 3
+  },
+  {
+   "ad": "Yayla Çorbası",
+   "kategori": "soup",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "0,5 su bardağı pirinç",
+    "2 su bardağı yoğurt",
+    "1 adet yumurta",
+    "2 yemek kaşığı un",
+    "1 adet tavuk bulyon",
+    "20 g tereyağı",
+    "1 yemek kaşığı kuru nane",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Pirinci yıkayıp bulyon ve 5 su bardağı suyla 15 dakika pişirin.\n2. Yoğurt, yumurta sarısı ve unu pürüzsüz olana kadar çırpın.\n3. Terbiyeye çorbadan birkaç kepçe ekleyerek ılıştırın, sonra sürekli karıştırarak çorbaya dökün; kısık ateşte karıştırarak 5 dakika, kaynayana kadar pişirin (kesilmemesi için karıştırmayı bırakmayın).\n4. Tuzunu ayarlayın. Tereyağında naneyi 10 saniye çevirip üzerine gezdirin.",
+   "kcal": 160,
+   "protein_g": 7
+  },
+  {
+   "ad": "Fırında Kekikli Tavuk But",
+   "kategori": "main",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": "chicken",
+   "vejetaryen": false,
+   "malzemeler": [
+    "1,2 kg tavuk but",
+    "3 yemek kaşığı zeytinyağı",
+    "3 diş sarımsak",
+    "1 tatlı kaşığı kekik",
+    "1 tatlı kaşığı tatlı toz biber",
+    "1 adet limon",
+    "Tuz",
+    "Karabiber"
+   ],
+   "hazirlanis": "1. Zeytinyağı, ezilmiş sarımsak, kekik, tatlı toz biber, limon suyu, tuz ve karabiberi karıştırın; butları bu karışımla en az 30 dakika marine edin.\n2. Butları derisi yukarı bakacak şekilde fırın tepsisine dizin.\n3. 200°C fırında 40–45 dakika, arada bir kez kendi suyuyla sulayarak, derisi kızarana kadar pişirin.",
+   "kcal": 420,
+   "protein_g": 42
+  },
+  {
+   "ad": "Etli Kuru Fasulye",
+   "kategori": "main",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": "beef",
+   "vejetaryen": false,
+   "malzemeler": [
+    "500 g kuru fasulye",
+    "400 g dana kuşbaşı",
+    "1 adet kuru soğan",
+    "2 yemek kaşığı domates salçası",
+    "2 yemek kaşığı zeytinyağı",
+    "20 g tereyağı",
+    "1 tatlı kaşığı tatlı toz biber",
+    "Tuz",
+    "Karabiber"
+   ],
+   "hazirlanis": "1. Fasulyeyi bir gece önceden bol suda ıslatın. Ertesi gün 10 dakika haşlayıp süzün (gaz yapmasını azaltır).\n2. Tencerede zeytinyağı ve tereyağında kuşbaşıyı suyunu salıp çekene kadar kavurun.\n3. Doğranmış soğanı ekleyip 3 dakika, salçayı ve tatlı toz biberi ekleyip 1 dakika çevirin.\n4. Fasulyeyi ve üzerini iki parmak geçecek kadar sıcak su ekleyin. Düdüklüde 25 dakika ya da normal tencerede kısık ateşte 1,5 saat pişirin. Tuzu en sonda ekleyin.",
+   "kcal": 450,
+   "protein_g": 32
+  },
+  {
+   "ad": "Fırında Limonlu Mezgit",
+   "kategori": "main",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": "fish",
+   "vejetaryen": false,
+   "malzemeler": [
+    "800 g mezgit fileto",
+    "3 yemek kaşığı zeytinyağı",
+    "2 diş sarımsak",
+    "1 adet limon",
+    "0,5 demet dereotu",
+    "1 tatlı kaşığı tatlı toz biber",
+    "Tuz",
+    "Karabiber"
+   ],
+   "hazirlanis": "1. Fırını 200°C'ye ısıtın. Filetoları yağlı kağıt serili tepsiye dizin, tuz ve karabiber serpin.\n2. Zeytinyağı, yarım limonun suyu, ezilmiş sarımsak ve tatlı toz biberi karıştırıp balıkların üzerine sürün; kalan limonu dilimleyip üzerine koyun.\n3. 12–15 dakika pişirin; kıyılmış dereotu serpip servis edin.",
+   "kcal": 300,
+   "protein_g": 40
+  },
+  {
+   "ad": "Fırında Sebzeli Köfte",
+   "kategori": "main",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": "beef",
+   "vejetaryen": false,
+   "malzemeler": [
+    "600 g dana kıyma",
+    "1 adet kuru soğan",
+    "50 g bayat ekmek içi",
+    "1 adet yumurta",
+    "2 diş sarımsak",
+    "1 tatlı kaşığı kimyon",
+    "3 adet patates",
+    "2 adet kapya biber",
+    "3 adet domates",
+    "1 yemek kaşığı domates salçası",
+    "2 yemek kaşığı zeytinyağı",
+    "0,5 demet maydanoz",
+    "Tuz",
+    "Karabiber"
+   ],
+   "hazirlanis": "1. Kıymaya rendelenmiş soğanı, ıslatıp sıkılmış ekmek içini, yumurtayı, ezilmiş sarımsağı, kimyonu, kıyılmış maydanozu, tuz ve karabiberi ekleyip 5 dakika yoğurun; yaklaşık 20 köfte yapın.\n2. Patatesleri elma dilim, biberleri iri, domatesleri halka doğrayın; köftelerle birlikte fırın tepsisine sırayla dizin.\n3. Salçayı 1,5 su bardağı sıcak su, zeytinyağı ve tuzla karıştırıp tepsiye dökün.\n4. 200°C fırında önce üzeri folyoyla 30 dakika, sonra folyoyu açıp 15–20 dakika, patatesler yumuşayıp köfteler kızarana kadar pişirin.",
+   "kcal": 520,
+   "protein_g": 32
+  },
+  {
+   "ad": "Kağıt Kebabı",
+   "kategori": "main",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": "beef",
+   "vejetaryen": false,
+   "malzemeler": [
+    "700 g dana kuşbaşı",
+    "1 adet kuru soğan",
+    "2 adet kapya biber",
+    "2 adet domates",
+    "1 adet havuç",
+    "1 su bardağı bezelye",
+    "3 diş sarımsak",
+    "1 yemek kaşığı domates salçası",
+    "2 yemek kaşığı zeytinyağı",
+    "1 tatlı kaşığı kekik",
+    "1 tatlı kaşığı tatlı toz biber",
+    "Tuz",
+    "Karabiber"
+   ],
+   "hazirlanis": "1. Kuşbaşıyı salça, zeytinyağı, ezilmiş sarımsak, kekik, tatlı toz biber, tuz ve karabiberle karıştırıp en az 1 saat marine edin.\n2. Soğanı, biberleri, domatesleri ve havucu küp doğrayıp bezelyeyle birlikte etle karıştırın.\n3. Dört büyük yağlı kağıdın ortasına paylaştırın; kağıtları paket gibi kapatıp ağızlarını kıvırın, tepsiye dizin.\n4. 180°C fırında 1,5 saat pişirin. Paketleri tabakta açarak servis edin.",
+   "kcal": 450,
+   "protein_g": 38
+  },
+  {
+   "ad": "Tereyağlı Bulgur Pilavı",
+   "kategori": "side",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "2 su bardağı pilavlık bulgur",
+    "1 adet kuru soğan",
+    "1 yemek kaşığı domates salçası",
+    "30 g tereyağı",
+    "1 yemek kaşığı zeytinyağı",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Soğanı ince doğrayıp tereyağı ve zeytinyağında 3 dakika kavurun; salçayı ekleyip 1 dakika çevirin.\n2. Bulguru ekleyip 2 dakika karıştırın; 3 su bardağı sıcak su ve tuzu ekleyin.\n3. Kaynayınca kısın, kapağı kapalı 15 dakika suyunu çekene kadar pişirin; 10 dakika demlendirin.",
+   "kcal": 300,
+   "protein_g": 8
+  },
+  {
+   "ad": "Tereyağlı Pirinç Pilavı",
+   "kategori": "side",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "2 su bardağı pirinç",
+    "40 g tereyağı",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Pirinci ılık tuzlu suda 20 dakika bekletip suyu berraklaşana kadar yıkayın, süzün.\n2. Tereyağında pirinci 3 dakika, taneler şeffaflaşana kadar kavurun.\n3. 3 su bardağı sıcak su ve tuzu ekleyin; kaynayınca kısın, kapağı kapalı 15 dakika pişirin, 10 dakika demlendirin.",
+   "kcal": 330,
+   "protein_g": 6
+  },
+  {
+   "ad": "Zeytinyağlı Pırasa",
+   "kategori": "side",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "1 kg pırasa",
+    "1 adet havuç",
+    "1 adet kuru soğan",
+    "5 yemek kaşığı zeytinyağı",
+    "1 tatlı kaşığı şeker",
+    "1 adet limon",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Pırasaları 2 cm'lik halkalar halinde doğrayıp yıkayın; havucu halka, soğanı küp doğrayın.\n2. Zeytinyağında soğanı 3 dakika, havucu 2 dakika, pırasayı 5 dakika çevirin.\n3. Şeker, tuz ve 1 su bardağı sıcak suyu ekleyin; kapağı kapalı, kısık ateşte 25 dakika pişirin.\n4. Limon suyunu gezdirin; ılık ya da soğuk servis edin. Bir gün önceden yapılabilir.",
+   "kcal": 150,
+   "protein_g": 3
+  },
+  {
+   "ad": "Cacık",
+   "kategori": "side",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "2 su bardağı yoğurt",
+    "2 adet salatalık",
+    "2 diş sarımsak",
+    "1 yemek kaşığı kuru nane",
+    "1 yemek kaşığı zeytinyağı",
+    "0,5 demet dereotu",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Salatalıkları küçük küp doğrayın ya da rendeleyip suyunu hafifçe sıkın.\n2. Yoğurdu ezilmiş sarımsak, tuz ve yarım su bardağı soğuk suyla çırpın.\n3. Salatalık ve kıyılmış dereotunu ekleyin; kuru nane serpip zeytinyağı gezdirin.",
+   "kcal": 90,
+   "protein_g": 5
+  },
+  {
+   "ad": "Şehriyeli Pirinç Pilavı",
+   "kategori": "side",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "2 su bardağı pirinç",
+    "0,5 su bardağı arpa şehriye",
+    "30 g tereyağı",
+    "1 yemek kaşığı zeytinyağı",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Pirinci ılık tuzlu suda 20 dakika bekletip suyu berraklaşana kadar yıkayın.\n2. Tereyağı ve zeytinyağında şehriyeyi kızarana kadar kavurun; pirinci ekleyip 2 dakika çevirin.\n3. 3 su bardağı sıcak su ve tuzu ekleyin; kaynayınca kısın, kapağı kapalı 15 dakika pişirin, 10 dakika demlendirin.",
+   "kcal": 320,
+   "protein_g": 6
+  },
+  {
+   "ad": "Çoban Salatası",
+   "kategori": "salad",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "3 adet domates",
+    "2 adet salatalık",
+    "1 adet kırmızı soğan",
+    "1 adet dolmalık biber",
+    "0,5 demet maydanoz",
+    "3 yemek kaşığı zeytinyağı",
+    "1 adet limon",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Domates, salatalık, soğan ve biberi küçük küp doğrayın; maydanozu kıyın.\n2. Zeytinyağı, limon suyu ve tuzla karıştırıp hemen servis edin.",
+   "kcal": 90,
+   "protein_g": 2
+  },
+  {
+   "ad": "Turşulu Mevsim Salatası",
+   "kategori": "salad",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "1 adet kıvırcık marul",
+    "2 adet havuç",
+    "0,25 adet kırmızı lahana",
+    "1 adet limon",
+    "3 yemek kaşığı zeytinyağı",
+    "300 g salatalık turşusu",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Marulu ve kırmızı lahanayı ince doğrayın, havucu rendeleyin.\n2. Limon suyu, zeytinyağı ve tuzla karıştırın.\n3. Yanında turşuyla servis edin.",
+   "kcal": 80,
+   "protein_g": 2
+  },
+  {
+   "ad": "Sumaklı Roka ve Kırmızı Soğan Salatası",
+   "kategori": "salad",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "2 demet roka",
+    "1 adet kırmızı soğan",
+    "1 yemek kaşığı sumak",
+    "1 adet limon",
+    "3 yemek kaşığı zeytinyağı",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Rokayı yıkayıp kurulayın; kırmızı soğanı ince ay dilim doğrayıp sumak ve tuzla ovun.\n2. Limon suyu ve zeytinyağını çırpın.\n3. Servisten hemen önce roka, soğan ve sosu karıştırın.",
+   "kcal": 90,
+   "protein_g": 2
+  },
+  {
+   "ad": "Gavurdağı Usulü Cevizli Salata",
+   "kategori": "salad",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "4 adet domates",
+    "1 adet kırmızı soğan",
+    "1 adet kapya biber",
+    "0,5 demet maydanoz",
+    "0,5 su bardağı ceviz",
+    "2 yemek kaşığı nar ekşisi",
+    "3 yemek kaşığı zeytinyağı",
+    "1 yemek kaşığı sumak",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Domates, soğan ve biberi çok küçük küp doğrayın; maydanozu kıyın, cevizi kabaca kırın.\n2. Nar ekşisi, zeytinyağı, sumak ve tuzla karıştırın. Bu tarife pul biber konmaz.",
+   "kcal": 170,
+   "protein_g": 4
+  },
+  {
+   "ad": "Narlı Kıvırcık Salata",
+   "kategori": "salad",
+   "mutfak": "Türk",
+   "porsiyon": 4,
+   "protein": null,
+   "vejetaryen": true,
+   "malzemeler": [
+    "1 adet kıvırcık marul",
+    "1 adet nar",
+    "4 adet taze soğan",
+    "0,5 demet dereotu",
+    "1 adet limon",
+    "3 yemek kaşığı zeytinyağı",
+    "1 yemek kaşığı nar ekşisi",
+    "Tuz"
+   ],
+   "hazirlanis": "1. Marulu yıkayıp ince doğrayın; taze soğanı ve dereotunu kıyın.\n2. Narın tanelerini çıkarın.\n3. Limon suyu, zeytinyağı, nar ekşisi ve tuzla sos yapın; servisten hemen önce karıştırın.",
+   "kcal": 110,
+   "protein_g": 2
+  }
+ ]
+}
