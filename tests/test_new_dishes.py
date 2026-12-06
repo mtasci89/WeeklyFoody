@@ -178,3 +178,46 @@ def test_prompt_tells_the_agent_to_search_the_web_when_dishes_are_rejected():
     assert "`web_ara`" in for_provider(section, "gemini")
     # Eski "kütüphane dışına çıkma" kuralı kalmadı
     assert "Aday tarifleri menüye koymazsın" not in SYSTEM_PROMPT
+
+
+@pytest.mark.asyncio
+async def test_weekly_job_leaves_an_approved_menu_alone(monkeypatch, db, settings):
+    """Sohbette seçilip yüklenen onaylı menüyü Pazar işi değiştirmez (taslağa çevirmez)."""
+    import app.agent.runner as runner
+    import app.scheduler.weekly as weekly
+    from sqlalchemy.orm import sessionmaker
+
+    from app.db.models import SessionState
+    from app.planner.dates import next_week_start
+
+    session = await MealPlannerService(db, settings).create_or_get_weekly_session(next_week_start())
+    MealPlannerService(db, settings).approve(session)
+    before = sorted((i.date, i.meal_slot, i.recipe_id) for i in session.meal_plan.items)
+    called = []
+
+    class FakeAgent:
+        def __init__(self, *args, **kwargs):
+            called.append(True)
+
+        @classmethod
+        def available(cls, settings):
+            return True
+
+        async def reply(self, *args, **kwargs):
+            called.append(True)
+
+        async def aclose(self):
+            pass
+
+    monkeypatch.setattr(runner, "MealPlannerAgent", FakeAgent)
+    monkeypatch.setattr(weekly, "SessionLocal", sessionmaker(bind=db.get_bind(), expire_on_commit=False))
+    monkeypatch.setattr(weekly, "get_settings", lambda: settings)
+    monkeypatch.setattr(weekly, "_CURRENT_BOT", None)
+
+    await weekly.weekly_plan_job()
+
+    assert called == []
+    db.expire_all()
+    db.refresh(session)
+    assert session.state in (SessionState.APPROVED, SessionState.PUBLISHED)
+    assert sorted((i.date, i.meal_slot, i.recipe_id) for i in session.meal_plan.items) == before

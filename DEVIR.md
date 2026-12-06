@@ -1,5 +1,21 @@
 # WeeklyFoody — devir notu
 
+## 2026-12-06 — Claude: Pazar işi onaylı menüyü taslağa çeviriyordu (düzeltildi)
+
+- Kullanıcı: sunucu (67479d9) ve uygulama (1.15) güncel ama 7 Aralık menüsü "Onaylı menü"de yok.
+  Burada boş veritabanıyla açılış ve API birebir denendi: menü yükleniyor, API doğru dönüyor.
+- Neden (kodla yeniden üretildi; canlı günlükle doğrulanmadı): `weekly_plan_job` (Pazar 10:00,
+  `misfire_grace_time` 1 saat; sunucu bu arada yeniden başlarsa açılışta çalışır) hafta zaten varsa ve
+  içinde `weekly_new_dishes` (2) kadar aday yemek yoksa ajanı "yeni yemek ekle" diye çağırıyordu; ajan
+  `ogun_degistir` ile onaylı menüyü değiştirip `AWAITING_APPROVAL`'a çeviriyordu. Yüklenen menülerdeki
+  tarifler aday değil, onaylı olduğu için her seferinde tetikleniyordu. 16 Kasım'da güncelleme öğleden
+  sonra yapıldığından görünmedi.
+- Düzeltme: `app/scheduler/weekly.py` hafta APPROVED/PUBLISHED ise hiçbir şey yapmaz
+  (`weekly_plan_skipped_approved`). Test: `test_new_dishes.test_weekly_job_leaves_an_approved_menu_alone`
+  (düzeltmesiz başarısız). 533 test geçti.
+- `app/seed/menu-2026-12-07.json` id'si `menu-2026-12-07-v2`: güncellemede asıl menü yeniden yüklenip
+  onaylanır (ajanın değiştirdiği 2 yemek geri alınır).
+
 ## 2026-12-06 — Claude: 7–11 Aralık menüsü (her gün çorba) + kişisel beslenme planı (PDF, repoda değil)
 
 - Kullanıcı kilo vermek için beslenme planı istedi; plan ve PDF'i sohbette verildi. Sağlık bilgisi

@@ -142,6 +142,14 @@ async def weekly_plan_job(**_legacy: object) -> None:
             if not settings.menu_research_enabled:
                 await fill_for_rules(db, settings, RecipeService(db).list_recipes(), library=True)
             session = await MealPlannerService(db, settings).create_or_get_weekly_session()
+            from app.db.models import SessionState
+
+            if session.state in (SessionState.APPROVED, SessionState.PUBLISHED):
+                # Kullanıcının onayladığı menüye dokunma. Eskiden ajan "yeni yemek ekle" diye onaylı
+                # menüyü değiştiriyor, menü taslağa dönüp "Onaylı menü"den kayboluyordu (sohbette
+                # seçilip yüklenen menüler; sunucu yeniden başlarken kaçırılan iş de çalışıyor).
+                logger.info("weekly_plan_skipped_approved week_start=%s", session.week_start)
+                return
             if not settings.menu_research_enabled and await _agent_new_dishes(settings, session):
                 db.expire_all()
                 session = MealPlannerService(db, settings).current_session(session.week_start)

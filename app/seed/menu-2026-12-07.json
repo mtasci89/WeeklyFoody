@@ -1,6 +1,6 @@
 {
- "id": "menu-2026-12-07",
- "aciklama": "Kullanıcının sohbette Claude ile seçtiği 7–11 Aralık menüsü (her gün çorba, ana, yan, salata; meze yok; hafta sonu boş).",
+ "id": "menu-2026-12-07-v2",
+ "aciklama": "Kullanıcının sohbette Claude ile seçtiği 7–11 Aralık menüsü (her gün çorba, ana, yan, salata; meze yok; hafta sonu boş). v2: Pazar işinin taslağa çevirdiği ilk yüklemeyi geri getirir.",
  "hafta_baslangic": "2026-12-07",
  "onayla": true,
  "kurallar": [

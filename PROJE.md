@@ -368,7 +368,7 @@ dosyaları bir kez uygular; uygulananlar `data/ice_aktarilanlar.json`. Dosya: ta
 (malzeme, hazırlanış, tahmini kcal/protein, `approved`), günler/slotlar, haftalık mezeler,
 `bos_gunler`, `onayla`. Kullanıcının seçtiği menü olduğu için ev kuralı uyarısı onayı
 durdurmaz (günlüğe `seed_rule_warning`). Geçmiş haftaya ait dosya yeni kurulumda uygulanmaz.
-`mezeler: []` o haftanın mezelerini kaldırır. `kurallar`: sohbette söylenen kalıcı ev kuralları (ör. "alkol kullanma"), yoksa eklenir.
+`mezeler: []` o haftanın mezelerini kaldırır. Pazar planlama işi (`weekly_plan_job`) onaylı haftaya dokunmaz. `kurallar`: sohbette söylenen kalıcı ev kuralları (ör. "alkol kullanma"), yoksa eklenir.
 
 Ev kuralı "alkol kullanma" / "içki kullanma" şarap, bira, rakı, votka, likör, mirin, sake vb.'ni de yasaklar
 (`FOOD_GROUPS['alkol']`); şarap sirkesi de takılır.
