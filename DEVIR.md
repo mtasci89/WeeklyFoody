@@ -1,5 +1,20 @@
 # WeeklyFoody — devir notu
 
+## 2026-12-14 — Claude: 15–18 Aralık menüsü (Salı–Cuma, meze yok) uygulamaya
+
+- Kullanıcı (sesle yazdığı için mesajlar karışık geldi; ara adımlarda menü sohbette doğrulatıldı):
+  Pazartesi iptal; mezeler iptal; çorbalar tereyağsız, az yağlı; karnıyarık Perşembe, tas kebabı Cuma;
+  pırasalı patates çorbası çıktı; tas kebabının yanında pilav yerine daha düşük kalorili bir şey;
+  kıymalı ıspanağın yanında sarımsaklı yoğurt yok (yoğurdu kendileri koyuyor).
+- Menü: Salı ezogelin / fırında yoğurtlu tavuk şiş / fırında sebze / Akdeniz salatası; Çrş sebze çorbası /
+  kıymalı ıspanak / tereyağsız patates püresi / yeşil salata; Prş sebzeli tavuk çorbası / fırında
+  karnıyarık / bulgur pilavı + cacık (`dinner_side_2`); Cuma kremasız karnabahar çorbası / tas kebabı /
+  limonlu buharda brokoli ve havuç / söğüş.
+- Yeni `app/seed/menu-2026-12-14.json` (16 tarif; 14, 19, 20 Aralık boş) + test (çorbalarda tereyağı yok
+  denetimi dahil). Kod değişmedi. 534 test geçti.
+- Kullanıcıya gönderilen kişisel PDF'ler (beslenme planı, porsiyonlar, Pazartesi alışveriş listesi)
+  repoda değil.
+
 ## 2026-12-06 — Claude: Pazar işi onaylı menüyü taslağa çeviriyordu (düzeltildi)
 
 - Kullanıcı: sunucu (67479d9) ve uygulama (1.15) güncel ama 7 Aralık menüsü "Onaylı menü"de yok.

@@ -258,3 +258,43 @@ def test_december_7_menu_has_soup_every_day(db, settings, tmp_path):
     assert roles == {date(2026, 12, 7) + timedelta(days=d): {"soup", "main", "side", "salad"} for d in range(5)}
     shopping = {i.name for i in ShoppingListService(db, configured).generate(session.meal_plan)}
     assert {"kırmızı mercimek", "kuru fasulye", "mezgit fileto", "dana kıyma", "dana kuşbaşı", "tavuk but"} <= shopping
+
+
+def test_december_14_menu_is_tuesday_to_friday_without_mezes(db, settings, tmp_path):
+    """15–18 Aralık: Salı–Cuma, her gün çorba + ana + yan (+ salata), meze yok; Pazartesi ve hafta sonu boş."""
+    from app.config import course_role
+    from app.memory.preferences import PreferenceService
+    from app.memory.rules import MealRules
+
+    for ban in ("zencefil kullanma", "zerdeçal kullanma", "somon kullanma", "zahter kullanma", "kabak kullanma",
+                "acı kullanma", "alkol kullanma"):
+        PreferenceService(db).add(ban)
+    data = json.loads((seed_import.SEED_DIR / "menu-2026-12-14.json").read_text(encoding="utf-8"))
+    configured = settings.model_copy(update={"data_dir": tmp_path})
+
+    summary = seed_import.apply_seed(db, configured, data)
+
+    assert "16 tarif" in summary and "16 öğün" in summary and "0 meze" in summary and "uyarı" not in summary
+    rules = MealRules.from_db(db)
+    service = RecipeService(db)
+    for row in data["tarifler"]:
+        assert not rules.excludes(service.find_recipe(row["ad"])), row["ad"]
+    # Çorbalarda tereyağı yok (kullanıcı: "çorbalar tereyağsız, az yağlı").
+    for row in data["tarifler"]:
+        if row["kategori"] == "soup":
+            assert not any("tereyağ" in line for line in row["malzemeler"]), row["ad"]
+    db.expire_all()
+    session = db.query(WeeklyPlanningSession).filter_by(week_start=date(2026, 12, 14)).one()
+    assert session.state == SessionState.APPROVED
+    assert not [i for i in session.meal_plan.items if i.meal_slot.startswith("hafta_")]
+    days = {}
+    for item in session.meal_plan.items:
+        days.setdefault(item.date, {}).setdefault(course_role(item.meal_slot), []).append(item.recipe.name)
+    assert set(days) == {date(2026, 12, 15) + timedelta(days=d) for d in range(4)}
+    assert days[date(2026, 12, 17)]["main"] == ["Fırında Karnıyarık"]
+    assert sorted(days[date(2026, 12, 17)]["side"]) == ["Cacık", "Tereyağlı Bulgur Pilavı"]
+    assert days[date(2026, 12, 18)]["main"] == ["Tas Kebabı"]
+    assert days[date(2026, 12, 18)]["side"] == ["Limonlu Buharda Brokoli ve Havuç"]
+    shopping = {i.name: i for i in ShoppingListService(db, configured).generate(session.meal_plan)}
+    assert {"dana kıyma", "dana kuşbaşı", "kemiksiz tavuk but", "ıspanak", "patlıcan"} <= set(shopping)
+    assert shopping["patates"].quantity is not None
